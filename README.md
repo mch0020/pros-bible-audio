@@ -8,3 +8,10 @@ https://mch0020.github.io/pros-bible-audio/
 - `words/list.txt`: the Strong's numbers that have a recording.
 
 These files were moved here from the app repo so they are not copied into every app deployment.
+
+Manuscript page photos used by the app's Manuscripts photo pane are in `photos/<copy>/...` (WebP, at most 2000-2400px wide):
+- `photos/05/`: Codex Bezae, Cambridge University Library (CC BY-NC 4.0).
+- `photos/P66/`: Papyrus 66, Internet Archive "papyrus66" (Public Domain Mark).
+- `photos/02/`: Codex Alexandrinus, 1909 British Museum facsimile (public domain).
+- `photos/01/`: Codex Sinaiticus, Lake 1911 facsimile (public domain).
+- `photos/AL/`, `photos/L/`, `photos/1Qisaa/`, `photos/P46/`: the app's own copies, credited in the app's App Guide > Sources.
